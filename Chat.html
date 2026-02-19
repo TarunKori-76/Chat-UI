@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Futuristic Chat UI Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <h2>NeoChat</h2>
+        <p>Futuristic Chat Simulator</p>
+      </div>
+
+      <div class="side-actions">
+        <button id="themeBtn" class="mini-btn">Toggle Theme</button>
+        <button id="exportBtn" class="mini-btn">Export</button>
+        <button id="clearBtn" class="mini-btn danger">Clear</button>
+      </div>
+
+      <h3 class="side-title">Chats</h3>
+      <div id="chatList" class="chat-list"></div>
+
+      <div class="side-footer">
+        <p>Saved in LocalStorage</p>
+      </div>
+    </aside>
+
+    <!-- Chat Area -->
+    <main class="chat">
+
+      <header class="chat-head">
+        <div class="chat-user">
+          <div class="avatar small" id="activeAvatar">B</div>
+          <div>
+            <h3 id="activeName">Bot Assistant</h3>
+            <p class="muted" id="activeStatus">Online • Auto replies</p>
+          </div>
+        </div>
+
+        <button id="voiceBtn" class="mini-btn glow">🎤 Voice</button>
+      </header>
+
+      <!-- Messages -->
+      <section id="messages" class="messages"></section>
+
+      <!-- Typing -->
+      <div id="typing" class="typing hidden">
+        <span></span><span></span><span></span>
+        <p>Typing...</p>
+      </div>
+
+      <!-- Emoji Picker -->
+      <div id="emojiBox" class="emoji-box hidden"></div>
+
+      <!-- Input -->
+      <footer class="chat-input">
+        <button id="emojiBtn" class="icon-btn">😄</button>
+        <input id="msgInput" type="text" placeholder="Type a message..." />
+        <button id="sendBtn">Send</button>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
